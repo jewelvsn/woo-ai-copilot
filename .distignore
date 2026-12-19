@@ -1,0 +1,52 @@
+# Files and directories excluded from the distributable plugin zip.
+# Patterns are matched against paths relative to the plugin root.
+# A trailing slash or a bare name matches directories; bare names match at
+# any depth.
+
+# Version control and CI
+.git
+.github
+.gitignore
+
+# Local editor / OS files
+.vscode
+.idea
+.DS_Store
+Thumbs.db
+
+# Development tooling and configuration
+.distignore
+.phpunit.cache
+.phpunit.result.cache
+phpunit.xml.dist
+composer.json
+composer.lock
+node_modules
+package.json
+pnpm-lock.yaml
+postcss.config.cjs
+tailwind.config.cjs
+tsconfig.json
+vite.config.mts
+build.sh
+bin
+
+# Tests and fixtures
+tests
+
+# WordPress.org listing assets (uploaded separately to SVN)
+.wordpress-org
+
+# Admin UI source (compiled assets are shipped)
+assets/admin/src
+
+# Composer packages are development-only; the plugin has no runtime
+# Composer dependencies and falls back to its bundled PSR-4 autoloader.
+vendor
+
+# Developer documentation is included so the in-plugin docs link resolves.
+
+# Local build artifacts
+dist
+woo-ai-copilot
+*.zip

@@ -1,0 +1,1495 @@
+# Copyright (C) 2026 Zayaan
+# This file is distributed under the same license as the WooCommerce AI Store Copilot plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: WooCommerce AI Store Copilot 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/zayaan/woo-ai-copilot/issues\n"
+"POT-Creation-Date: 2026-12-19 22:00+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: woo-ai-copilot\n"
+
+#. translators: 1: object type, 2: object id
+#: src/Admin/Rest/BaseController.php:135
+#, php-format
+msgid "%1$s #%2$d"
+msgstr ""
+
+#: assets/admin/src/components/Undo.tsx:164
+#, php-format
+msgid "%d day(s) left"
+msgstr ""
+
+#: src/Core/HealthCheck.php:87
+#, php-format
+msgid "%d failed job"
+msgid_plural "%d failed jobs"
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/admin/src/components/Queue.tsx:102
+#, php-format
+msgid "%s copied to clipboard."
+msgstr ""
+
+#. translators: %s: provider label
+#: src/AI/Providers/OpenAICompatibleProvider.php:174
+#, php-format
+msgid "%s responded, but the test response was not valid."
+msgstr ""
+
+#. translators: %s: provider label
+#: src/AI/Providers/OpenAICompatibleProvider.php:126
+#, php-format
+msgid "%s returned an empty response."
+msgstr ""
+
+#: src/Admin/Rest/AutoPilotController.php:185
+msgid "A product_id is required to run that task."
+msgstr ""
+
+#: src/AutoPilot/AutoPilotRunner.php:277
+msgid "A reply draft already exists for that review."
+msgstr ""
+
+#: src/AutoPilot/Guardrails.php:63
+msgid "Action Scheduler is unavailable, so Auto-Pilot cannot run."
+msgstr ""
+
+#: src/AutoPilot/AutoPilotScheduler.php:107
+#: src/Core/Async.php:58
+msgid "Action Scheduler is unavailable."
+msgstr ""
+
+#: src/Core/Async.php:36
+msgid "Action Scheduler is unavailable. Make sure WooCommerce is active and its scheduled actions are working."
+msgstr ""
+
+#: assets/admin/src/components/Queue.tsx:188
+#: assets/admin/src/components/Undo.tsx:139
+msgid "Actions"
+msgstr ""
+
+#: src/Analytics/DailyBriefing.php:87
+msgid "Add an AI provider key in Settings to generate the AI briefing. Local metrics are shown below."
+msgstr ""
+
+#: src/Core/HealthCheck.php:67
+msgid "AES-256-GCM/Sodium"
+msgstr ""
+
+#: assets/admin/src/components/Queue.tsx:218
+msgid "After"
+msgstr ""
+
+#: assets/admin/src/components/Queue.tsx:271
+#: assets/admin/src/components/Queue.tsx:273
+msgid "After value"
+msgstr ""
+
+#: src/Admin/AdminMenu.php:42
+#: src/Core/Plugin.php:116
+msgid "AI Copilot"
+msgstr ""
+
+#: assets/admin/src/App.tsx:117
+msgid "AI Copilot sections"
+msgstr ""
+
+#. translators: %s: AI MCP version
+#: src/Integration/AiMcp/Compatibility.php:99
+#, php-format
+msgid "AI MCP %s is older than the required 1.0.0."
+msgstr ""
+
+#. translators: %s: error message
+#: src/Integration/AiMcp/FunctionClientAdapter.php:67
+#, php-format
+msgid "AI MCP call failed: %s"
+msgstr ""
+
+#. translators: %s: error message
+#: src/Integration/AiMcp/Compatibility.php:146
+#, php-format
+msgid "AI MCP client could not be created: %s"
+msgstr ""
+
+#: src/Integration/AiMcp/Compatibility.php:181
+msgid "AI MCP client does not implement complete()."
+msgstr ""
+
+#. translators: 1: AI MCP contract version, 2: expected contract version
+#: src/Integration/AiMcp/Compatibility.php:128
+#, php-format
+msgid "AI MCP contract %1$s is not compatible with the required contract %2$s."
+msgstr ""
+
+#: src/Integration/AiMcp/Compatibility.php:115
+msgid "AI MCP does not declare AIVMCP_CONTRACT_VERSION, so compatibility cannot be proven."
+msgstr ""
+
+#: src/Integration/AiMcp/AiMcpGateway.php:104
+msgid "AI MCP is active but has no AI provider configured."
+msgstr ""
+
+#: src/Integration/AiMcp/AiMcpGateway.php:63
+msgid "AI MCP is active but has no AI provider configured. Configure it in AI MCP settings or switch to standalone BYOK."
+msgstr ""
+
+#: src/Integration/AiMcp/Compatibility.php:199
+msgid "AI MCP is compatible and ready."
+msgstr ""
+
+#: src/Integration/AiMcp/Compatibility.php:200
+msgid "AI MCP is compatible but has no provider configured."
+msgstr ""
+
+#: src/AI/AIService.php:233
+msgid "AI MCP is not active or compatible."
+msgstr ""
+
+#: src/Integration/AiMcp/Compatibility.php:84
+#: src/Integration/AiMcp/IntegrationManager.php:103
+msgid "AI MCP is not active."
+msgstr ""
+
+#: src/Integration/AiMcp/AiMcpGateway.php:132
+msgid "AI MCP responded, but the test response was not valid."
+msgstr ""
+
+#: src/Integration/AiMcp/UsageNormalizer.php:30
+msgid "AI MCP returned an empty completion."
+msgstr ""
+
+#: src/Integration/AiMcp/FunctionClientAdapter.php:80
+msgid "AI MCP returned an unexpected response type."
+msgstr ""
+
+#: src/Integration/AiMcp/Compatibility.php:170
+msgid "AI MCP returned no client object."
+msgstr ""
+
+#: src/AutoPilot/Guardrails.php:73
+msgid "AI MCP shared routing is enabled but AI MCP is not compatible. Auto-Pilot is paused to avoid switching providers mid-run."
+msgstr ""
+
+#: src/AutoPilot/AutoPilotScheduler.php:115
+msgid "AI MCP shared routing is enabled but not compatible."
+msgstr ""
+
+#: src/AI/AIService.php:195
+msgid "AI MCP shared routing is enabled, but its client is unavailable. Disable shared-key routing or restore AI MCP."
+msgstr ""
+
+#: src/Core/Settings.php:284
+msgid "AI MCP was not detected. Install and activate it before enabling shared-key routing."
+msgstr ""
+
+#: assets/admin/src/components/Settings.tsx:53
+msgid "AI Provider"
+msgstr ""
+
+#: src/AI/CostGuard.php:63
+msgid "AI requests are currently paused by a site administrator."
+msgstr ""
+
+#: src/AutoPilot/Guardrails.php:67
+msgid "AI requests are paused by a site administrator."
+msgstr ""
+
+#: src/Admin/AdminMenu.php:112
+#: src/Admin/AdminMenu.php:41
+msgid "AI Store Copilot"
+msgstr ""
+
+#: assets/admin/src/components/Dashboard.tsx:118
+msgid "AI Usage & Budget"
+msgstr ""
+
+#: assets/admin/src/App.tsx:113
+msgid "AI-assisted catalog, search, review, and store analytics with human approval and 30-day undo."
+msgstr ""
+
+#: src/Queue/Appliers/FaqApplier.php:97
+msgid "An FAQ entry exceeds the allowed length."
+msgstr ""
+
+#: assets/admin/src/components/AutoPilot.tsx:152
+msgid "Analyze Zero Searches"
+msgstr ""
+
+#: src/AI/CostGuard.php:86
+msgid "Another AI request is currently updating the usage budget. Please try again."
+msgstr ""
+
+#: assets/admin/src/components/Settings.tsx:29
+msgid "Anthropic"
+msgstr ""
+
+#: assets/admin/src/components/Settings.tsx:421
+msgid "API Key"
+msgstr ""
+
+#: assets/admin/src/components/Queue.tsx:39
+#: assets/admin/src/components/Undo.tsx:133
+msgid "Applied"
+msgstr ""
+
+#: assets/admin/src/components/Dashboard.tsx:173
+msgid "Applied today"
+msgstr ""
+
+#: assets/admin/src/App.tsx:25
+#: assets/admin/src/components/Queue.tsx:124
+msgid "Approval Queue"
+msgstr ""
+
+#: assets/admin/src/components/Queue.tsx:241
+msgid "Approve"
+msgstr ""
+
+#. translators: %d: minimum number of reviews
+#: src/Reviews/ReviewAnalyzer.php:85
+#, php-format
+msgid "At least %d approved reviews are needed to generate a summary."
+msgstr ""
+
+#: src/Queue/Appliers/TaxonomyApplier.php:77
+msgid "At most 10 terms may be added at once."
+msgstr ""
+
+#: assets/admin/src/components/Settings.tsx:46
+msgid "Audience"
+msgstr ""
+
+#: assets/admin/src/App.tsx:29
+msgid "Auto-Pilot"
+msgstr ""
+
+#: assets/admin/src/components/AutoPilot.tsx:96
+msgid "Auto-Pilot Control"
+msgstr ""
+
+#: src/AutoPilot/Guardrails.php:59
+msgid "Auto-Pilot is disabled or paused."
+msgstr ""
+
+#: assets/admin/src/components/AutoPilot.tsx:44
+msgid "Auto-Pilot paused."
+msgstr ""
+
+#: assets/admin/src/components/AutoPilot.tsx:44
+msgid "Auto-Pilot resumed."
+msgstr ""
+
+#: src/Core/HealthCheck.php:61
+msgid "Available"
+msgstr ""
+
+#: assets/admin/src/components/Settings.tsx:48
+msgid "Banned words"
+msgstr ""
+
+#: assets/admin/src/components/Settings.tsx:493
+msgid "Base URL"
+msgstr ""
+
+#: assets/admin/src/components/Queue.tsx:210
+msgid "Before"
+msgstr ""
+
+#: assets/admin/src/components/Queue.tsx:266
+#: assets/admin/src/components/Queue.tsx:268
+msgid "Before value"
+msgstr ""
+
+#: assets/admin/src/components/Settings.tsx:55
+msgid "Brand Voice"
+msgstr ""
+
+#: assets/admin/src/components/Settings.tsx:54
+msgid "Budgets & Limits"
+msgstr ""
+
+#: assets/admin/src/components/Settings.tsx:623
+msgid "Calls are blocked when a budget or call cap is reached. A budget of 0 blocks paid calls for the period."
+msgstr ""
+
+#: assets/admin/src/components/Undo.tsx:241
+msgid "Cancel"
+msgstr ""
+
+#: src/AutoPilot/AutoPilotRunner.php:121
+msgid "Catalog backfill is disabled."
+msgstr ""
+
+#: assets/admin/src/components/Catalog.tsx:89
+msgid "Catalog Health"
+msgstr ""
+
+#: assets/admin/src/App.tsx:27
+msgid "Catalog Optimizer"
+msgstr ""
+
+#: assets/admin/src/components/Catalog.tsx:42
+msgid "Catalog scan started."
+msgstr ""
+
+#: assets/admin/src/components/Queue.tsx:185
+msgid "Changes"
+msgstr ""
+
+#: assets/admin/src/components/Health.tsx:114
+msgid "Checks"
+msgstr ""
+
+#: src/AI/Providers/AnthropicProvider.php:127
+msgid "Claude responded, but the test response was not valid."
+msgstr ""
+
+#: src/AI/Providers/AnthropicProvider.php:89
+msgid "Claude returned an empty response."
+msgstr ""
+
+#: assets/admin/src/components/Settings.tsx:48
+msgid "Comma-separated words the AI must avoid."
+msgstr ""
+
+#: assets/admin/src/components/Health.tsx:122
+msgid "Component"
+msgstr ""
+
+#: src/AI/Providers/RouterProvider.php:48
+msgid "Configure a valid HTTP(S) base URL for the OpenAI-compatible router in AI Copilot → Settings."
+msgstr ""
+
+#: assets/admin/src/components/Settings.tsx:365
+msgid "Configure the AI provider, budgets, brand voice, and privacy behavior for the copilot."
+msgstr ""
+
+#: assets/admin/src/components/Undo.tsx:230
+msgid "Confirm Rollback"
+msgstr ""
+
+#: assets/admin/src/components/Settings.tsx:262
+msgid "Connection successful."
+msgstr ""
+
+#: assets/admin/src/components/Queue.tsx:265
+msgid "Copy value"
+msgstr ""
+
+#: assets/admin/src/components/Queue.tsx:104
+msgid "Could not copy to clipboard."
+msgstr ""
+
+#: assets/admin/src/components/Undo.tsx:130
+msgid "Current snapshot"
+msgstr ""
+
+#: assets/admin/src/components/Settings.tsx:37
+#: src/Core/RouterPresets.php:56
+msgid "Custom endpoint"
+msgstr ""
+
+#: assets/admin/src/components/Settings.tsx:671
+msgid "Customer names, emails, and addresses are never sent to AI providers. Queue, snapshot, search, and usage data are retained according to the retention policy."
+msgstr ""
+
+#: src/AutoPilot/AutoPilotRunner.php:191
+msgid "Daily briefing is disabled."
+msgstr ""
+
+#: assets/admin/src/components/Settings.tsx:574
+msgid "Daily budget (USD)"
+msgstr ""
+
+#: assets/admin/src/components/Settings.tsx:598
+msgid "Daily call cap"
+msgstr ""
+
+#: assets/admin/src/components/Dashboard.tsx:141
+msgid "Daily Calls"
+msgstr ""
+
+#: assets/admin/src/components/Dashboard.tsx:123
+msgid "Daily Spend"
+msgstr ""
+
+#: assets/admin/src/App.tsx:24
+#: assets/admin/src/components/Dashboard.tsx:102
+msgid "Dashboard"
+msgstr ""
+
+#: assets/admin/src/components/Settings.tsx:56
+msgid "Data & Privacy"
+msgstr ""
+
+#: assets/admin/src/components/Settings.tsx:668
+msgid "Delete all plugin data when the plugin is uninstalled"
+msgstr ""
+
+#: assets/admin/src/components/Health.tsx:128
+msgid "Detail"
+msgstr ""
+
+#: src/Core/HealthCheck.php:79
+msgid "Detected (optional)"
+msgstr ""
+
+#: assets/admin/src/components/AutoPilot.tsx:103
+msgid "Disabled"
+msgstr ""
+
+#: assets/admin/src/components/SearchReviews.tsx:206
+msgid "Draft Reply"
+msgstr ""
+
+#: assets/admin/src/components/SearchReviews.tsx:203
+msgid "Drafting…"
+msgstr ""
+
+#: src/Queue/Appliers/FaqApplier.php:86
+msgid "Each FAQ entry must have a question and answer."
+msgstr ""
+
+#: src/Queue/Appliers/FaqApplier.php:93
+msgid "Each FAQ entry needs a non-empty question and answer."
+msgstr ""
+
+#: assets/admin/src/components/AutoPilot.tsx:103
+msgid "Enabled"
+msgstr ""
+
+#: src/Core/Settings.php:270
+msgid "Enter a valid base URL before using the OpenAI-compatible router."
+msgstr ""
+
+#: src/Core/Settings.php:253
+msgid "Enter a valid HTTP(S) router base URL without credentials, query string, or fragment."
+msgstr ""
+
+#: assets/admin/src/components/Settings.tsx:415
+msgid "Enter the exact model ID from your router. Leave pricing below at 0 if unknown; calls still run and cost is recorded as Unknown."
+msgstr ""
+
+#: assets/admin/src/components/Dashboard.tsx:77
+msgid "Error loading dashboard"
+msgstr ""
+
+#: assets/admin/src/components/Undo.tsx:102
+msgid "Every approved change stores the previous value. Snapshots expire after the configured retention period (30 days by default)."
+msgstr ""
+
+#: assets/admin/src/components/Settings.tsx:45
+msgid "Example: helpful, expert, warm"
+msgstr ""
+
+#: assets/admin/src/components/Undo.tsx:136
+msgid "Expires"
+msgstr ""
+
+#: assets/admin/src/components/Health.tsx:144
+msgid "Fail"
+msgstr ""
+
+#: assets/admin/src/components/Queue.tsx:41
+msgid "Failed"
+msgstr ""
+
+#: src/Catalog/CatalogServiceProvider.php:77
+msgid "FAQ"
+msgstr ""
+
+#: assets/admin/src/components/Queue.tsx:182
+#: assets/admin/src/components/Undo.tsx:127
+msgid "Field"
+msgstr ""
+
+#: assets/admin/src/components/Settings.tsx:47
+msgid "Formatting and voice preferences."
+msgstr ""
+
+#: assets/admin/src/components/AutoPilot.tsx:111
+msgid "Frequency"
+msgstr ""
+
+#: src/Catalog/CatalogServiceProvider.php:80
+msgid "Frequently Asked Questions"
+msgstr ""
+
+#: src/AI/Providers/GeminiProvider.php:132
+msgid "Gemini responded, but the test response was not valid."
+msgstr ""
+
+#: src/AI/Providers/GeminiProvider.php:94
+msgid "Gemini returned an empty response."
+msgstr ""
+
+#: assets/admin/src/components/SearchReviews.tsx:148
+msgid "Generating…"
+msgstr ""
+
+#: assets/admin/src/components/SearchReviews.tsx:151
+msgid "Get Suggestion"
+msgstr ""
+
+#: assets/admin/src/components/Settings.tsx:30
+msgid "Google Gemini"
+msgstr ""
+
+#: src/Core/RouterPresets.php:38
+msgid "Groq"
+msgstr ""
+
+#: assets/admin/src/components/Health.tsx:100
+msgid "Healthy"
+msgstr ""
+
+#: assets/admin/src/components/Settings.tsx:507
+msgid "Include the API version path (usually /v1). Do not include /chat/completions."
+msgstr ""
+
+#: assets/admin/src/components/Settings.tsx:513
+msgid "Input price (USD / 1M tokens)"
+msgstr ""
+
+#: assets/admin/src/components/Dashboard.tsx:186
+msgid "Integration"
+msgstr ""
+
+#: assets/admin/src/components/Catalog.tsx:110
+msgid "Issues by Type"
+msgstr ""
+
+#: assets/admin/src/components/Health.tsx:100
+msgid "Issues Detected"
+msgstr ""
+
+#: assets/admin/src/components/Queue.tsx:77
+msgid "Item approved."
+msgstr ""
+
+#: assets/admin/src/components/Queue.tsx:90
+msgid "Item rejected."
+msgstr ""
+
+#: assets/admin/src/components/Settings.tsx:451
+msgid "Keys are encrypted at rest and never returned to the browser."
+msgstr ""
+
+#: assets/admin/src/components/Settings.tsx:49
+msgid "Language"
+msgstr ""
+
+#: assets/admin/src/components/Settings.tsx:277
+msgid "Loading settings…"
+msgstr ""
+
+#: src/Admin/AdminMenu.php:126
+msgid "Loading the AI Copilot…"
+msgstr ""
+
+#: assets/admin/src/components/Settings.tsx:558
+msgid "Local privacy scrubbing, response validation, and CostGuard still apply. Disable this to use the API key above instead."
+msgstr ""
+
+#: assets/admin/src/components/Settings.tsx:49
+msgid "Locale such as en_US."
+msgstr ""
+
+#: assets/admin/src/components/AutoPilot.tsx:134
+msgid "Manual Tasks"
+msgstr ""
+
+#: src/Core/RouterPresets.php:44
+msgid "Mistral AI"
+msgstr ""
+
+#: assets/admin/src/components/Settings.tsx:404
+msgid "Model"
+msgstr ""
+
+#: assets/admin/src/components/Settings.tsx:586
+msgid "Monthly budget (USD)"
+msgstr ""
+
+#: assets/admin/src/components/Settings.tsx:610
+msgid "Monthly call cap"
+msgstr ""
+
+#: assets/admin/src/components/Dashboard.tsx:132
+msgid "Monthly Spend"
+msgstr ""
+
+#: assets/admin/src/components/Queue.tsx:259
+msgid "More actions"
+msgstr ""
+
+#: assets/admin/src/components/Queue.tsx:306
+#: assets/admin/src/components/Undo.tsx:215
+msgid "Next"
+msgstr ""
+
+#: src/AI/AIService.php:70
+#: src/AI/Providers/OpenAICompatibleProvider.php:59
+msgid "No AI model is configured. Set one in AI Copilot → Settings."
+msgstr ""
+
+#: src/AutoPilot/AutoPilotScheduler.php:111
+#: src/AutoPilot/Guardrails.php:79
+msgid "No AI provider is configured."
+msgstr ""
+
+#. translators: %s: provider label
+#: src/AI/Providers/AbstractProvider.php:53
+#, php-format
+msgid "No API key is configured for %s."
+msgstr ""
+
+#: assets/admin/src/components/Catalog.tsx:145
+msgid "No audit data available yet."
+msgstr ""
+
+#: assets/admin/src/components/Settings.tsx:356
+msgid "No authenticated encryption extension is available. API keys cannot be stored safely on this server."
+msgstr ""
+
+#: src/Queue/QueueManager.php:249
+#: src/Queue/QueueManager.php:250
+msgid "No field applier is registered for this item."
+msgstr ""
+
+#: src/Queue/SnapshotManager.php:44
+msgid "No field applier is registered for this queue item."
+msgstr ""
+
+#: src/Queue/SnapshotManager.php:140
+msgid "No field applier is registered for this snapshot."
+msgstr ""
+
+#: assets/admin/src/components/Queue.tsx:168
+msgid "No items found."
+msgstr ""
+
+#: assets/admin/src/components/SearchReviews.tsx:177
+msgid "No pending reviews."
+msgstr ""
+
+#. translators: 1: provider, 2: model
+#: src/AI/ModelPricing.php:71
+#, php-format
+msgid "No pricing is configured for %1$s / %2$s. Add it with the wac_model_pricing filter before using this model."
+msgstr ""
+
+#: src/Core/Settings.php:356
+msgid "No secure encryption extension is available. The API key was not saved."
+msgstr ""
+
+#: assets/admin/src/components/Undo.tsx:115
+msgid "No undoable changes yet."
+msgstr ""
+
+#: src/Queue/Appliers/TaxonomyApplier.php:73
+msgid "No valid term names were provided."
+msgstr ""
+
+#: assets/admin/src/components/SearchReviews.tsx:120
+msgid "No zero-result searches recorded."
+msgstr ""
+
+#: src/Core/HealthCheck.php:47
+msgid "Not detected"
+msgstr ""
+
+#: assets/admin/src/components/Queue.tsx:179
+#: assets/admin/src/components/Undo.tsx:124
+msgid "Object"
+msgstr ""
+
+#: assets/admin/src/components/Queue.tsx:289
+#: assets/admin/src/components/Undo.tsx:198
+msgid "of"
+msgstr ""
+
+#: assets/admin/src/components/Health.tsx:144
+msgid "OK"
+msgstr ""
+
+#: src/Core/RouterPresets.php:50
+msgid "Ollama (local)"
+msgstr ""
+
+#: assets/admin/src/components/Settings.tsx:28
+msgid "OpenAI"
+msgstr ""
+
+#: assets/admin/src/components/Settings.tsx:31
+#: src/AI/Providers/RouterProvider.php:26
+msgid "OpenAI-compatible router"
+msgstr ""
+
+#: src/Core/RouterPresets.php:26
+msgid "OpenRouter"
+msgstr ""
+
+#: src/Catalog/CatalogOptimizer.php:197
+msgid "Optimize at most 500 products per batch."
+msgstr ""
+
+#: assets/admin/src/components/Settings.tsx:437
+msgid "Optional for this endpoint"
+msgstr ""
+
+#: assets/admin/src/components/Settings.tsx:528
+msgid "Output price (USD / 1M tokens)"
+msgstr ""
+
+#: assets/admin/src/components/Queue.tsx:289
+#: assets/admin/src/components/Undo.tsx:198
+msgid "Page"
+msgstr ""
+
+#: assets/admin/src/components/AutoPilot.tsx:124
+msgid "Pause"
+msgstr ""
+
+#: assets/admin/src/components/AutoPilot.tsx:106
+msgid "Paused"
+msgstr ""
+
+#: src/AutoPilot/AutoPilotScheduler.php:133
+msgid "Paused manually."
+msgstr ""
+
+#: assets/admin/src/components/Queue.tsx:38
+msgid "Pending"
+msgstr ""
+
+#: assets/admin/src/components/Dashboard.tsx:159
+msgid "Pending approvals"
+msgstr ""
+
+#: assets/admin/src/components/SearchReviews.tsx:170
+msgid "Pending Reviews"
+msgstr ""
+
+#: assets/admin/src/components/Health.tsx:106
+msgid "Plugin Version:"
+msgstr ""
+
+#: assets/admin/src/components/Queue.tsx:298
+#: assets/admin/src/components/Undo.tsx:207
+msgid "Previous"
+msgstr ""
+
+#: assets/admin/src/components/Settings.tsx:542
+msgid "Pricing is optional. Leave both fields at 0 to allow calls with cost recorded as Unknown; call caps still apply, and a zero daily or monthly budget blocks unpriced calls."
+msgstr ""
+
+#. translators: %d: product id
+#: src/Admin/Rest/BaseController.php:112
+#, php-format
+msgid "Product #%d"
+msgstr ""
+
+#: src/Admin/Rest/SearchController.php:164
+#: src/Search/ZeroSearchAnalyzer.php:161
+msgid "Provide at least one tag name."
+msgstr ""
+
+#: assets/admin/src/components/Settings.tsx:388
+msgid "Provider"
+msgstr ""
+
+#: assets/admin/src/components/Dashboard.tsx:153
+msgid "Queue Status"
+msgstr ""
+
+#: src/Bridge/ToolRegistry.php:131
+msgid "Read-only access to aggregate store metrics, zero-result searches, and catalog audit summaries. Cannot modify products, orders, or settings."
+msgstr ""
+
+#: assets/admin/src/components/Health.tsx:160
+msgid "Recent Failed Jobs"
+msgstr ""
+
+#: assets/admin/src/components/Dashboard.tsx:103
+#: assets/admin/src/components/Dashboard.tsx:108
+msgid "Refresh dashboard"
+msgstr ""
+
+#: assets/admin/src/components/Queue.tsx:250
+msgid "Reject"
+msgstr ""
+
+#: assets/admin/src/components/Queue.tsx:40
+msgid "Rejected"
+msgstr ""
+
+#: assets/admin/src/components/Dashboard.tsx:178
+msgid "Rejected today"
+msgstr ""
+
+#: assets/admin/src/components/Settings.tsx:464
+msgid "Remove the stored key on save"
+msgstr ""
+
+#: assets/admin/src/components/SearchReviews.tsx:71
+msgid "Reply drafted and queued for approval."
+msgstr ""
+
+#: assets/admin/src/components/Undo.tsx:65
+#, php-format
+msgid "Restored %d value(s)."
+msgstr ""
+
+#: assets/admin/src/components/AutoPilot.tsx:119
+msgid "Resume"
+msgstr ""
+
+#: assets/admin/src/components/Dashboard.tsx:80
+#: assets/admin/src/components/Settings.tsx:291
+msgid "Retry"
+msgstr ""
+
+#: src/Bridge/ToolRegistry.php:79
+msgid "Return the latest catalog audit summary: products scanned, per-issue counts (SEO, descriptions, alt text, FAQ, missing images), and the IDs of products with issues."
+msgstr ""
+
+#: src/Bridge/ToolRegistry.php:35
+msgid "Return the latest WooCommerce AI Copilot daily briefing: aggregate revenue and order metrics, catalog audit counts, pending approvals, and the optional AI narrative. No customer data is included."
+msgstr ""
+
+#: src/Bridge/ToolRegistry.php:56
+msgid "Return the most frequent storefront searches that returned no products, with hit counts and any generated fix suggestions. Search terms are privacy-scrubbed."
+msgstr ""
+
+#: assets/admin/src/components/Dashboard.tsx:165
+msgid "Review"
+msgstr ""
+
+#. translators: 1: review excerpt, 2: review id
+#: src/Admin/Rest/BaseController.php:126
+#, php-format
+msgid "Review #%2$d: %1$s"
+msgstr ""
+
+#: src/AutoPilot/AutoPilotRunner.php:231
+#: src/AutoPilot/AutoPilotRunner.php:273
+msgid "Review drafting is disabled."
+msgstr ""
+
+#: assets/admin/src/components/Undo.tsx:183
+#: assets/admin/src/components/Undo.tsx:240
+msgid "Roll back"
+msgstr ""
+
+#: assets/admin/src/components/Undo.tsx:234
+#, php-format
+msgid "Roll back \"%1$s\" to the value captured on %2$s? This overwrites the current value."
+msgstr ""
+
+#: assets/admin/src/components/Undo.tsx:178
+msgid "Rolling back…"
+msgstr ""
+
+#: assets/admin/src/components/Settings.tsx:555
+msgid "Route AI requests through AI MCP when it is compatible"
+msgstr ""
+
+#: assets/admin/src/components/Settings.tsx:473
+msgid "Router connection"
+msgstr ""
+
+#: assets/admin/src/components/Settings.tsx:477
+msgid "Router preset"
+msgstr ""
+
+#: src/AI/CostGuard.php:102
+msgid "Router pricing is not configured and the AI budget is set to zero. Add router pricing or set non-zero daily and monthly budgets."
+msgstr ""
+
+#: assets/admin/src/components/AutoPilot.tsx:149
+msgid "Run Catalog Backfill"
+msgstr ""
+
+#: assets/admin/src/components/AutoPilot.tsx:145
+msgid "Run Daily Briefing"
+msgstr ""
+
+#: assets/admin/src/components/AutoPilot.tsx:142
+msgid "Running…"
+msgstr ""
+
+#: assets/admin/src/components/Settings.tsx:704
+msgid "Save Settings"
+msgstr ""
+
+#: assets/admin/src/components/Settings.tsx:701
+msgid "Saving…"
+msgstr ""
+
+#: assets/admin/src/components/Catalog.tsx:97
+msgid "Scanned"
+msgstr ""
+
+#: assets/admin/src/components/Catalog.tsx:129
+msgid "Scanning…"
+msgstr ""
+
+#: assets/admin/src/App.tsx:28
+msgid "Search & Reviews"
+msgstr ""
+
+#: assets/admin/src/components/Queue.tsx:127
+msgid "Search..."
+msgstr ""
+
+#: src/Admin/Rest/QueueController.php:208
+msgid "Select at least one item to approve."
+msgstr ""
+
+#: src/Catalog/CatalogOptimizer.php:193
+msgid "Select at least one product to optimize."
+msgstr ""
+
+#: assets/admin/src/App.tsx:30
+#: assets/admin/src/components/Settings.tsx:363
+msgid "Settings"
+msgstr ""
+
+#: assets/admin/src/components/Settings.tsx:289
+msgid "Settings could not be loaded."
+msgstr ""
+
+#: assets/admin/src/components/Settings.tsx:241
+msgid "Settings saved."
+msgstr ""
+
+#: assets/admin/src/components/Settings.tsx:371
+msgid "Settings sections"
+msgstr ""
+
+#: src/Core/HealthCheck.php:79
+msgid "Standalone mode"
+msgstr ""
+
+#: assets/admin/src/components/Catalog.tsx:132
+msgid "Start Full Scan"
+msgstr ""
+
+#: assets/admin/src/components/Health.tsx:125
+msgid "Status"
+msgstr ""
+
+#: src/Queue/Appliers/ReviewReplyApplier.php:92
+msgid "Store owner"
+msgstr ""
+
+#: assets/admin/src/components/Settings.tsx:435
+msgid "Stored key — enter a new key to replace it"
+msgstr ""
+
+#: assets/admin/src/components/Settings.tsx:47
+msgid "Style"
+msgstr ""
+
+#: assets/admin/src/components/SearchReviews.tsx:60
+msgid "Suggestion generated."
+msgstr ""
+
+#: assets/admin/src/App.tsx:31
+msgid "System Health"
+msgstr ""
+
+#: assets/admin/src/components/Health.tsx:97
+msgid "System Status"
+msgstr ""
+
+#: assets/admin/src/components/AutoPilot.tsx:54
+msgid "Task started."
+msgstr ""
+
+#: src/Queue/Appliers/TaxonomyApplier.php:67
+msgid "Taxonomy terms must be a list of names."
+msgstr ""
+
+#: assets/admin/src/components/Settings.tsx:689
+msgid "Test Connection"
+msgstr ""
+
+#: assets/admin/src/components/Settings.tsx:679
+msgid "Testing a connection saves the current settings first."
+msgstr ""
+
+#: assets/admin/src/components/Settings.tsx:686
+msgid "Testing…"
+msgstr ""
+
+#: src/Queue/QueueManager.php:225
+#: src/Queue/QueueManager.php:240
+#: src/Queue/QueueManager.php:361
+msgid "That approval item does not exist."
+msgstr ""
+
+#: src/AutoPilot/AutoPilotRunner.php:78
+msgid "That Auto-Pilot task is disabled."
+msgstr ""
+
+#: src/Admin/Rest/AutoPilotController.php:186
+msgid "That Auto-Pilot task is not recognized."
+msgstr ""
+
+#: src/Admin/Rest/JobsController.php:108
+msgid "That background job no longer exists."
+msgstr ""
+
+#: src/Queue/QueueManager.php:230
+#: src/Queue/QueueManager.php:363
+msgid "That item is no longer waiting for approval."
+msgstr ""
+
+#: src/Bridge/ToolRegistry.php:147
+msgid "That MCP tool is not registered."
+msgstr ""
+
+#: src/AutoPilot/AutoPilotRunner.php:82
+msgid "That product is excluded from Auto-Pilot."
+msgstr ""
+
+#: src/AutoPilot/AutoPilotRunner.php:86
+msgid "That product was optimized recently, so Auto-Pilot skipped it."
+msgstr ""
+
+#: src/Reviews/ReviewAnalyzer.php:134
+msgid "That review no longer exists."
+msgstr ""
+
+#: src/Admin/Rest/SearchController.php:188
+msgid "That search could not be marked as ignored."
+msgstr ""
+
+#: src/Queue/SnapshotManager.php:130
+msgid "That undo snapshot is no longer active."
+msgstr ""
+
+#: src/Queue/SnapshotManager.php:126
+msgid "That undo snapshot no longer exists."
+msgstr ""
+
+#: src/Search/ZeroSearchAnalyzer.php:151
+#: src/Search/ZeroSearchAnalyzer.php:61
+msgid "That zero-result search no longer exists."
+msgstr ""
+
+#: src/Admin/AdminMenu.php:123
+msgid "The admin app has not been built yet. Run \"pnpm install && pnpm build\" in the plugin directory to generate assets."
+msgstr ""
+
+#: src/Admin/AdminMenu.php:128
+msgid "The AI Copilot admin app requires JavaScript."
+msgstr ""
+
+#: src/Integration/AiMcp/FunctionClientAdapter.php:56
+msgid "The AI MCP client does not implement complete()."
+msgstr ""
+
+#: src/Queue/QueueManager.php:106
+msgid "The AI proposal matches the current value, so nothing was queued."
+msgstr ""
+
+#. translators: %s: provider id
+#: src/AI/AIService.php:208
+#, php-format
+msgid "The AI provider \"%s\" is not registered."
+msgstr ""
+
+#. translators: %s: transport error message
+#: src/AI/Providers/AbstractProvider.php:82
+#, php-format
+msgid "The AI provider could not be reached: %s"
+msgstr ""
+
+#: src/AI/Providers/AbstractProvider.php:113
+msgid "The AI provider returned a malformed response."
+msgstr ""
+
+#. translators: %d: HTTP status code
+#: src/AI/Providers/AbstractProvider.php:98
+#, php-format
+msgid "The AI provider returned HTTP %d."
+msgstr ""
+
+#: src/AI/AIResponse.php:32
+msgid "The AI provider returned invalid JSON."
+msgstr ""
+
+#: src/AI/CostGuard.php:165
+msgid "The AI usage budget could not be reserved. Please try again."
+msgstr ""
+
+#: src/Queue/Appliers/AltTextApplier.php:80
+msgid "The alt text exceeds 200 characters."
+msgstr ""
+
+#: src/Queue/Appliers/AltTextApplier.php:76
+msgid "The alt text is too short."
+msgstr ""
+
+#: src/Queue/Appliers/AltTextApplier.php:69
+msgid "The alt text must be text."
+msgstr ""
+
+#: src/Queue/Appliers/AltTextApplier.php:108
+msgid "The alt text snapshot is invalid."
+msgstr ""
+
+#: src/Core/Settings.php:362
+msgid "The API key could not be encrypted and was not saved."
+msgstr ""
+
+#: src/Core/JobRepository.php:49
+msgid "The background job could not be created."
+msgstr ""
+
+#: src/Core/JobRepository.php:54
+msgid "The background job could not be loaded."
+msgstr ""
+
+#: src/Core/Async.php:44
+msgid "The background job could not be scheduled."
+msgstr ""
+
+#: src/AI/CostGuard.php:110
+msgid "The daily AI call cap has been reached. Raise the cap in Settings or wait until tomorrow (UTC)."
+msgstr ""
+
+#: src/Queue/Appliers/FaqApplier.php:81
+msgid "The FAQ may contain at most 8 entries."
+msgstr ""
+
+#: src/Queue/Appliers/FaqApplier.php:77
+msgid "The FAQ must be a list of question and answer pairs."
+msgstr ""
+
+#. translators: %s: field name
+#: src/Bridge/ToolRegistry.php:193
+#, php-format
+msgid "The field \"%s\" must be an integer."
+msgstr ""
+
+#. translators: 1: object type, 2: field name
+#: src/Queue/QueueManager.php:75
+#, php-format
+msgid "The field %2$s on %1$s is not allowlisted for AI edits."
+msgstr ""
+
+#: src/Queue/Appliers/AltTextApplier.php:115
+msgid "The image attachment no longer exists."
+msgstr ""
+
+#: src/Queue/QueueManager.php:280
+msgid "The live value changed after this proposal was created. Regenerate the proposal and review it again."
+msgstr ""
+
+#: src/Queue/QueueManager.php:269
+msgid "The live value changed after this proposal was created. Regenerate the proposal to continue."
+msgstr ""
+
+#: src/Queue/Appliers/ProductMetaApplier.php:84
+msgid "The meta description exceeds 300 characters."
+msgstr ""
+
+#: src/Queue/Appliers/ProductMetaApplier.php:81
+msgid "The meta description is too short."
+msgstr ""
+
+#: assets/admin/src/components/Settings.tsx:416
+msgid "The model must have pricing configured or AI calls will be blocked by CostGuard."
+msgstr ""
+
+#: src/AI/CostGuard.php:118
+msgid "The monthly AI call cap has been reached. Raise the cap in Settings or wait until next month (UTC)."
+msgstr ""
+
+#: src/Queue/Appliers/FaqApplier.php:73
+#: src/Queue/Appliers/ProductCopyApplier.php:54
+#: src/Queue/Appliers/ProductMetaApplier.php:59
+#: src/Reviews/ReviewAnalyzer.php:65
+msgid "The product does not exist."
+msgstr ""
+
+#: src/Queue/Appliers/AltTextApplier.php:49
+#: src/Queue/Appliers/AltTextApplier.php:65
+msgid "The product has no featured image to describe."
+msgstr ""
+
+#: src/Catalog/CatalogOptimizer.php:310
+#: src/Queue/Appliers/AltTextApplier.php:133
+#: src/Queue/Appliers/FaqApplier.php:125
+#: src/Queue/Appliers/FaqApplier.php:45
+#: src/Queue/Appliers/ProductCopyApplier.php:138
+#: src/Queue/Appliers/ProductMetaApplier.php:111
+#: src/Queue/Appliers/ProductMetaApplier.php:47
+#: src/Queue/Appliers/TaxonomyApplier.php:101
+#: src/Queue/Appliers/TaxonomyApplier.php:43
+msgid "The product no longer exists."
+msgstr ""
+
+#: src/Queue/SnapshotManager.php:146
+msgid "The product or review for this snapshot no longer exists, so it cannot be restored."
+msgstr ""
+
+#: src/Queue/QueueManager.php:164
+msgid "The proposal could not be queued."
+msgstr ""
+
+#. translators: %d: maximum characters
+#: src/Queue/Appliers/ProductCopyApplier.php:84
+#, php-format
+msgid "The proposed value exceeds the %d character limit."
+msgstr ""
+
+#: src/Queue/Appliers/ProductCopyApplier.php:63
+msgid "The proposed value is empty."
+msgstr ""
+
+#: src/Queue/Appliers/ProductCopyApplier.php:58
+#: src/Queue/Appliers/ProductMetaApplier.php:63
+msgid "The proposed value must be text."
+msgstr ""
+
+#: src/Queue/QueueManager.php:171
+msgid "The queued proposal could not be loaded."
+msgstr ""
+
+#: src/Core/Async.php:70
+msgid "The recurring job could not be scheduled."
+msgstr ""
+
+#: src/Queue/Appliers/ReviewReplyApplier.php:74
+msgid "The reply exceeds 1500 characters."
+msgstr ""
+
+#: src/Queue/Appliers/ReviewReplyApplier.php:70
+msgid "The reply is too short."
+msgstr ""
+
+#: src/Queue/Appliers/ReviewReplyApplier.php:63
+msgid "The reply must be text."
+msgstr ""
+
+#: src/AI/AIService.php:77
+msgid "The request contained no usable content after privacy scrubbing."
+msgstr ""
+
+#: src/Queue/Appliers/ReviewReplyApplier.php:59
+msgid "The review does not exist."
+msgstr ""
+
+#: src/Queue/Appliers/ReviewReplyApplier.php:39
+#: src/Queue/Appliers/ReviewReplyApplier.php:88
+msgid "The review no longer exists."
+msgstr ""
+
+#: src/Queue/Appliers/ReviewReplyApplier.php:115
+msgid "The review reply could not be created."
+msgstr ""
+
+#: src/Queue/SnapshotManager.php:74
+msgid "The rollback snapshot could not be created, so the change was not applied."
+msgstr ""
+
+#: src/Search/ZeroSearchAnalyzer.php:155
+msgid "The selected product does not exist."
+msgstr ""
+
+#: src/Queue/Appliers/ProductMetaApplier.php:74
+msgid "The SEO title exceeds 120 characters."
+msgstr ""
+
+#: src/Queue/Appliers/ProductMetaApplier.php:71
+msgid "The SEO title is too short."
+msgstr ""
+
+#: src/Queue/Appliers/ProductCopyApplier.php:121
+msgid "The snapshot value is invalid."
+msgstr ""
+
+#: assets/admin/src/components/Settings.tsx:448
+msgid "The stored key is locked because the encryption fingerprint changed. Enter the key again to replace it."
+msgstr ""
+
+#: src/Queue/QueueManager.php:577
+msgid "The target object no longer exists."
+msgstr ""
+
+#: src/Queue/QueueManager.php:513
+msgid "The target object was deleted."
+msgstr ""
+
+#: src/Queue/QueueManager.php:84
+msgid "The target product or review does not exist."
+msgstr ""
+
+#: src/Queue/QueueManager.php:255
+msgid "The target product or review no longer exists."
+msgstr ""
+
+#: src/Queue/Appliers/TaxonomyApplier.php:47
+msgid "The taxonomy is not available."
+msgstr ""
+
+#: src/Queue/SnapshotManager.php:135
+msgid "The undo window for this change has expired."
+msgstr ""
+
+#: assets/admin/src/components/Settings.tsx:450
+msgid "This endpoint can run without an API key. Keys are still encrypted at rest if you provide one."
+msgstr ""
+
+#: src/Queue/SnapshotManager.php:164
+msgid "This field has changed since the AI edit was applied. Review the current value, then force the undo if you still want to restore the earlier value."
+msgstr ""
+
+#: src/AI/CostGuard.php:126
+msgid "This request would exceed the daily AI budget. Raise the budget in Settings or wait until tomorrow (UTC)."
+msgstr ""
+
+#: src/AI/CostGuard.php:134
+msgid "This request would exceed the monthly AI budget. Raise the budget in Settings or wait until next month (UTC)."
+msgstr ""
+
+#: src/Core/RouterPresets.php:32
+msgid "Together AI"
+msgstr ""
+
+#: assets/admin/src/components/Settings.tsx:45
+msgid "Tone"
+msgstr ""
+
+#: assets/admin/src/components/Catalog.tsx:103
+msgid "Total Issues"
+msgstr ""
+
+#: src/Core/HealthCheck.php:61
+msgid "Unavailable"
+msgstr ""
+
+#: assets/admin/src/App.tsx:26
+msgid "Undo"
+msgstr ""
+
+#: assets/admin/src/components/Undo.tsx:100
+msgid "Undo Applied Changes"
+msgstr ""
+
+#: src/AI/AIService.php:240
+msgid "Unknown AI provider."
+msgstr ""
+
+#: src/Core/Settings.php:232
+msgid "Unsupported AI provider."
+msgstr ""
+
+#: src/Queue/Appliers/ProductCopyApplier.php:48
+#: src/Queue/Appliers/ProductCopyApplier.php:76
+msgid "Unsupported product field."
+msgstr ""
+
+#: src/Core/Settings.php:242
+msgid "Unsupported router preset."
+msgstr ""
+
+#: src/Queue/Appliers/ProductMetaApplier.php:53
+#: src/Queue/Appliers/ProductMetaApplier.php:89
+msgid "Unsupported SEO field."
+msgstr ""
+
+#: src/Queue/Appliers/TaxonomyApplier.php:105
+#: src/Queue/Appliers/TaxonomyApplier.php:63
+msgid "Unsupported taxonomy."
+msgstr ""
+
+#: src/Core/HealthCheck.php:94
+msgid "Up to date"
+msgstr ""
+
+#: assets/admin/src/components/Catalog.tsx:137
+msgid "View Pending Fixes"
+msgstr ""
+
+#: assets/admin/src/components/AutoPilot.tsx:162
+msgid "Warnings"
+msgstr ""
+
+#: assets/admin/src/components/Settings.tsx:46
+msgid "Who the copy is written for."
+msgstr ""
+
+#: src/Bridge/ToolRegistry.php:130
+msgid "WooCommerce AI Copilot (read-only)"
+msgstr ""
+
+#: assets/admin/src/App.tsx:110
+msgid "WooCommerce AI Store Copilot"
+msgstr ""
+
+#. translators: %s: plugin version
+#: assets/admin/src/components/Settings.tsx:715
+#, php-format
+msgid "WooCommerce AI Store Copilot %s"
+msgstr ""
+
+#: woo-ai-copilot.php:38
+msgid "WooCommerce AI Store Copilot requires PHP 8.2 or newer. Please upgrade PHP before activating the plugin."
+msgstr ""
+
+#: woo-ai-copilot.php:88
+msgid "WooCommerce AI Store Copilot requires WooCommerce to be installed and active."
+msgstr ""
+
+#. translators: %s: compatibility detail
+#: src/Bridge/BridgeServiceProvider.php:71
+#, php-format
+msgid "WooCommerce AI Store Copilot: AI MCP is active but not compatible, so the read-only bridge is disabled. %s"
+msgstr ""
+
+#: src/Catalog/CatalogOptimizer.php:305
+#: src/Catalog/CatalogScanner.php:47
+#: src/Queue/Appliers/AltTextApplier.php:128
+#: src/Queue/Appliers/ProductCopyApplier.php:133
+#: src/Reviews/ReviewAnalyzer.php:60
+msgid "WooCommerce is not available."
+msgstr ""
+
+#: src/Admin/Rest/BaseController.php:37
+msgid "You do not have permission to manage the AI Copilot."
+msgstr ""
+
+#: src/Admin/Rest/BaseController.php:33
+msgid "You must be signed in to use the AI Copilot."
+msgstr ""
+
+#: src/Admin/Rest/BaseController.php:48
+msgid "Your role does not have access to the AI Copilot."
+msgstr ""
+
+#: src/Admin/AdminMenu.php:113
+msgid "Your role does not have access to the AI Copilot. Ask an administrator to grant access."
+msgstr ""
+
+#: src/AutoPilot/AutoPilotRunner.php:210
+msgid "Zero-result search digest is disabled."
+msgstr ""
+
+#: assets/admin/src/components/SearchReviews.tsx:113
+msgid "Zero-Result Searches"
+msgstr ""

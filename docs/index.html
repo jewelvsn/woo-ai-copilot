@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WooCommerce AI Store Copilot — Documentation</title>
+    <style>
+        :root {
+            --bg: #FAFAFA;
+            --fg: #171717;
+            --muted: #525252;
+            --card: #FFFFFF;
+            --border: #E5E5E5;
+            --primary: #2563EB;
+            --code-bg: #F4F4F5;
+        }
+        * { box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            font-size: 15px;
+            line-height: 1.6;
+            color: var(--fg);
+            background: var(--bg);
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 32px 24px 64px;
+        }
+        h1 { font-size: 28px; font-weight: 600; margin: 0 0 8px; }
+        h2 { font-size: 20px; font-weight: 600; margin: 32px 0 12px; color: var(--fg); border-bottom: 1px solid var(--border); padding-bottom: 6px; }
+        h3 { font-size: 16px; font-weight: 600; margin: 20px 0 8px; }
+        p { margin: 8px 0; }
+        a { color: var(--primary); text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        code {
+            font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+            background: var(--code-bg);
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-size: 13px;
+        }
+        pre {
+            background: var(--code-bg);
+            border: 1px solid var(--border);
+            padding: 14px 16px;
+            border-radius: 6px;
+            overflow-x: auto;
+            font-size: 13px;
+            line-height: 1.5;
+        }
+        pre code { background: transparent; padding: 0; }
+        ul, ol { padding-left: 22px; }
+        li { margin: 4px 0; }
+        .lead { color: var(--muted); font-size: 16px; margin-bottom: 24px; }
+        .card {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 16px 20px;
+            margin: 12px 0;
+        }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; }
+        table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 14px; }
+        th, td { text-align: left; padding: 8px 12px; border-bottom: 1px solid var(--border); }
+        th { font-weight: 600; color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: 0.02em; }
+    </style>
+</head>
+<body>
+    <h1>WooCommerce AI Store Copilot</h1>
+    <p class="lead">AI-powered catalog optimization, search insights, review management, and store analytics for WooCommerce — with human-in-the-loop approval and 30-day undo.</p>
+
+    <h2>Installation</h2>
+    <p>Install via the WordPress plugin uploader, or clone into <code>wp-content/plugins/woo-ai-copilot</code>. Requires PHP 8.2+ and WooCommerce 9.5+.</p>
+    <ol>
+        <li>Activate the plugin through the <strong>Plugins</strong> menu.</li>
+        <li>Go to <strong>WooCommerce → AI Copilot</strong>.</li>
+        <li>Choose a provider on the <strong>Settings → Provider</strong> tab.</li>
+        <li>Enter your API key (it is encrypted at rest with AES-256-GCM).</li>
+        <li>Start a catalog scan or enable Auto-Pilot.</li>
+    </ol>
+
+    <h2>Providers</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>OpenAI</h3>
+            <p>GPT-4o, GPT-4o-mini, and other OpenAI chat models. Fixed endpoint.</p>
+        </div>
+        <div class="card">
+            <h3>Anthropic</h3>
+            <p>Claude 3.5 Sonnet, Haiku, Opus. Fixed endpoint.</p>
+        </div>
+        <div class="card">
+            <h3>Google Gemini</h3>
+            <p>Gemini 1.5/2.0 models. Fixed endpoint.</p>
+        </div>
+        <div class="card">
+            <h3>Router</h3>
+            <p>Any OpenAI-compatible endpoint. Presets for OpenRouter, Together, Groq, Mistral, Ollama, or a custom base URL. Pricing is optional — blank pricing means calls still work, cost is recorded as <code>unknown</code>.</p>
+        </div>
+    </div>
+
+    <h2>Configuration</h2>
+    <p>The Settings screen is split into four section tabs:</p>
+    <ul>
+        <li><strong>Provider</strong> — pick a provider, enter the API key, choose the model, and (for Router) set the base URL and optional pricing.</li>
+        <li><strong>Budgets</strong> — set daily and monthly spend caps, plus call caps.</li>
+        <li><strong>Brand voice</strong> — tone, audience, and style instructions used when drafting replies and catalog copy.</li>
+        <li><strong>Privacy</strong> — data-retention and PII-scrubbing toggles.</li>
+    </ul>
+    <p>A persistent action bar at the bottom holds <strong>Test Connection</strong> (which saves the form before probing) and <strong>Save Settings</strong>.</p>
+
+    <h2>Features</h2>
+
+    <h3>Catalog Optimizer</h3>
+    <p>Scans products for missing SEO titles, meta descriptions, short descriptions, alt text, and FAQs. Click <strong>Start Full Scan</strong> to begin. Results appear in the Approval Queue.</p>
+
+    <h3>Approval Queue</h3>
+    <p>All AI-generated changes are queued here. Review the <em>Before</em> and <em>After</em> diffs. Use the row menu to copy either value. Click <strong>Approve</strong> to apply or <strong>Reject</strong> to discard. Search and filter by status.</p>
+
+    <h3>30-Day Undo</h3>
+    <p>Every approved change creates a snapshot. Go to the <strong>Undo</strong> tab to roll back changes within 30 days. Rollback is confirmed in an accessible dialog (no <code>window.confirm</code>).</p>
+
+    <h3>Zero-Result Searches</h3>
+    <p>Tracks searches that returned no products. Use <strong>Get Suggestion</strong> to generate AI-driven tag or synonym recommendations.</p>
+
+    <h3>Review Management</h3>
+    <p>Draft professional replies to customer reviews using your configured brand voice. Replies are queued for approval before being posted.</p>
+
+    <h3>Daily Briefing</h3>
+    <p>Aggregate store metrics and an optional AI-generated narrative, delivered daily.</p>
+
+    <h3>Auto-Pilot</h3>
+    <p>Enable Auto-Pilot to run background tasks like daily briefings and catalog backfills. Use the <strong>Pause</strong> button to stop all automated tasks. Guardrails and exclusion rules keep it safe.</p>
+
+    <h3>Health</h3>
+    <p>The <strong>Health</strong> tab runs diagnostics: provider connectivity, queue state, database schema, cron status, and encryption health.</p>
+
+    <h2>REST API</h2>
+    <p>The plugin exposes a REST namespace at <code>/wp-json/wac-admin/v1</code>. All endpoints require <code>manage_woocommerce</code> capability and a valid nonce.</p>
+    <table>
+        <thead>
+            <tr><th>Method</th><th>Endpoint</th><th>Purpose</th></tr>
+        </thead>
+        <tbody>
+            <tr><td><code>GET</code></td><td><code>/dashboard</code></td><td>Overview of usage and queue status.</td></tr>
+            <tr><td><code>GET</code></td><td><code>/queue</code></td><td>List approval items (paginated, filterable).</td></tr>
+            <tr><td><code>POST</code></td><td><code>/queue/approve</code></td><td>Approve a specific item.</td></tr>
+            <tr><td><code>POST</code></td><td><code>/queue/reject</code></td><td>Reject a specific item.</td></tr>
+            <tr><td><code>GET</code></td><td><code>/snapshots</code></td><td>List undoable snapshots.</td></tr>
+            <tr><td><code>POST</code></td><td><code>/snapshots/rollback</code></td><td>Roll back a snapshot.</td></tr>
+            <tr><td><code>GET</code></td><td><code>/settings</code></td><td>Read current settings.</td></tr>
+            <tr><td><code>POST</code></td><td><code>/settings</code></td><td>Update settings.</td></tr>
+            <tr><td><code>POST</code></td><td><code>/settings/test</code></td><td>Test the configured provider.</td></tr>
+            <tr><td><code>GET</code></td><td><code>/health</code></td><td>System diagnostics.</td></tr>
+            <tr><td><code>GET</code></td><td><code>/catalog/audit</code></td><td>Catalog scan results.</td></tr>
+            <tr><td><code>GET</code></td><td><code>/searches/zero-results</code></td><td>Zero-result searches.</td></tr>
+            <tr><td><code>GET</code></td><td><code>/reviews/pending</code></td><td>Pending review replies.</td></tr>
+            <tr><td><code>GET</code></td><td><code>/autopilot/status</code></td><td>Auto-Pilot state.</td></tr>
+        </tbody>
+    </table>
+
+    <h2>Privacy &amp; Security</h2>
+    <ul>
+        <li>No customer PII is sent to external AI providers. Only anonymized product data and aggregate metrics are used.</li>
+        <li>API keys are encrypted at rest using AES-256-GCM.</li>
+        <li>All AI prompts are scrubbed of personal data before sending.</li>
+        <li>Direct access to PHP files is blocked (<code>ABSPATH</code> guard on every file).</li>
+        <li>All output is escaped (<code>esc_html</code>, <code>esc_attr</code>, <code>wp_kses_post</code>) and all REST input is sanitized.</li>
+    </ul>
+
+    <h2>Internationalization</h2>
+    <p>The plugin is fully translation-ready using the <code>woo-ai-copilot</code> text domain. The translation template is at <code>languages/woo-ai-copilot.pot</code> and is regenerated with <code>php bin/make-pot.php</code>.</p>
+
+    <h2>Developer documentation</h2>
+    <p>The admin UI design system (tokens, components, scoping rules, accessibility checklist) is documented in <a href="design-system.md">design-system.md</a>.</p>
+</body>
+</html>

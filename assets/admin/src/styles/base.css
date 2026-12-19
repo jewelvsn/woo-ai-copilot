@@ -1,0 +1,158 @@
+/* Scoped base layer — replaces Tailwind's preflight for the plugin UI.
+ * Normalizes typography, box-sizing, and form controls against WP admin
+ * defaults without leaking outside #wac-admin-root.
+ */
+
+#wac-admin-root {
+  font-family: var(--wac-font-sans);
+  font-size: var(--wac-font-size-base);
+  line-height: 1.5;
+  color: var(--wac-foreground);
+  background-color: var(--wac-background);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#wac-admin-root *,
+#wac-admin-root *::before,
+#wac-admin-root *::after {
+  box-sizing: border-box;
+}
+
+/* Layout container — replaces Tailwind's container plugin, which cannot be
+ * scoped with the `important` selector option. */
+#wac-admin-root .wac-container {
+  width: 100%;
+}
+
+#wac-admin-root button,
+#wac-admin-root input,
+#wac-admin-root optgroup,
+#wac-admin-root select,
+#wac-admin-root textarea {
+  font-family: inherit;
+  font-size: 100%;
+  line-height: 1.5;
+  margin: 0;
+  padding: 0;
+  color: inherit;
+}
+
+#wac-admin-root button,
+#wac-admin-root [role="button"] {
+  cursor: pointer;
+}
+
+#wac-admin-root button:disabled,
+#wac-admin-root [role="button"][aria-disabled="true"] {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+#wac-admin-root img,
+#wac-admin-root svg,
+#wac-admin-root video,
+#wac-admin-root canvas {
+  display: block;
+  max-width: 100%;
+}
+
+#wac-admin-root a {
+  color: var(--wac-primary);
+  text-decoration: none;
+}
+
+#wac-admin-root a:hover {
+  color: var(--wac-primary-hover);
+  text-decoration: underline;
+}
+
+#wac-admin-root h1,
+#wac-admin-root h2,
+#wac-admin-root h3,
+#wac-admin-root h4,
+#wac-admin-root h5,
+#wac-admin-root h6 {
+  font-size: inherit;
+  font-weight: inherit;
+  margin: 0;
+}
+
+#wac-admin-root p {
+  margin: 0;
+}
+
+#wac-admin-root ul,
+#wac-admin-root ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+#wac-admin-root table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+#wac-admin-root pre,
+#wac-admin-root code {
+  font-family: var(--wac-font-mono);
+  font-size: var(--wac-font-size-sm);
+}
+
+/* Focus visible — consistent focus ring for keyboard navigation */
+#wac-admin-root :focus-visible {
+  outline: 2px solid var(--wac-ring);
+  outline-offset: 2px;
+}
+
+/* Tabs — custom rules keep the legacy .wac-tab / .is-active contract. */
+#wac-admin-root .wac-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px;
+  border-bottom: 1px solid var(--wac-border);
+}
+
+#wac-admin-root .wac-tab {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  background: transparent;
+  padding: 10px 12px;
+  margin-bottom: -1px;
+  font-size: var(--wac-font-size-base);
+  font-weight: 500;
+  color: var(--wac-muted-foreground);
+  white-space: nowrap;
+}
+
+#wac-admin-root .wac-tab:hover {
+  color: var(--wac-foreground);
+}
+
+#wac-admin-root .wac-tab.is-active {
+  color: var(--wac-primary);
+  border-bottom-color: var(--wac-primary);
+}
+
+#wac-admin-root .wac-live {
+  min-height: 20px;
+  font-size: var(--wac-font-size-sm);
+  color: var(--wac-muted-foreground);
+}
+
+/* Reduce motion for users who prefer it */
+@media (prefers-reduced-motion: reduce) {
+  #wac-admin-root *,
+  #wac-admin-root *::before,
+  #wac-admin-root *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

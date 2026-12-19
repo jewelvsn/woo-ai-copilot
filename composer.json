@@ -1,0 +1,30 @@
+{
+    "name": "zayaan/woo-ai-copilot",
+    "description": "AI-powered catalog, search, review, and analytics copilot for WooCommerce with human approval and 30-day undo.",
+    "type": "wordpress-plugin",
+    "license": "GPL-2.0-or-later",
+    "require": {
+        "php": ">=8.2"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.5",
+        "wp-phpunit/wp-phpunit": "^6.6",
+        "yoast/phpunit-polyfills": "^2.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "WooAICopilot\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "WooAICopilot\\Tests\\": "tests/"
+        }
+    },
+    "config": {
+        "platform": {
+            "php": "8.2.0"
+        },
+        "sort-packages": true
+    }
+}

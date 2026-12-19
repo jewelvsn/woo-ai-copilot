@@ -1,0 +1,74 @@
+name: CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        php-version: ['8.2', '8.3']
+
+    steps:
+    - uses: actions/checkout@v4
+
+    - name: Setup PHP
+      uses: shivammathur/setup-php@v2
+      with:
+        php-version: ${{ matrix.php-version }}
+        extensions: mbstring, openssl, sodium
+        coverage: none
+
+    - name: Validate Composer
+      run: composer validate
+
+    - name: Install Composer dependencies
+      run: composer install --prefer-dist --no-progress
+
+    - name: Run PHPUnit
+      run: vendor/bin/phpunit
+
+    - name: Lint PHP
+      run: find src -name '*.php' -exec php -l {} \;
+
+  build:
+    runs-on: ubuntu-latest
+    needs: test
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+
+    steps:
+    - uses: actions/checkout@v4
+
+    - name: Setup Node
+      uses: actions/setup-node@v4
+      with:
+        node-version: '20'
+
+    - name: Setup PHP
+      uses: shivammathur/setup-php@v2
+      with:
+        php-version: '8.2'
+
+    - name: Install dependencies
+      run: |
+        composer install --no-dev --optimize-autoloader
+        npm ci
+
+    - name: Build Admin SPA
+      run: npm run build
+
+    - name: Create distribution zip
+      run: |
+        mkdir woo-ai-copilot
+        cp -r src vendor composer.json uninstall.php woo-ai-copilot.php readme.txt CHANGELOG.md docs assets woo-ai-copilot/
+        zip -r woo-ai-copilot.zip woo-ai-copilot/
+
+    - name: Upload artifact
+      uses: actions/upload-artifact@v4
+      with:
+        name: woo-ai-copilot
+        path: woo-ai-copilot.zip
